@@ -1,0 +1,707 @@
+{
+  "brief": "Grip Guard launch set",
+  "product": "Grip Guard",
+  "feedback_from": null,
+  "prompts": [
+    {
+      "prompt_id": "c01-v1",
+      "concept_id": "c01",
+      "version": 1,
+      "scenario": "Four friends having fun, laughing on the golf course. It should feel very lifestyle.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Four friends having fun, laughing on the golf course. It should feel very lifestyle.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c01-v2",
+      "concept_id": "c01",
+      "version": 2,
+      "scenario": "Four friends having fun, laughing on the golf course. It should feel very lifestyle.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Four friends having fun, laughing on the golf course. It should feel very lifestyle.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c01-v3",
+      "concept_id": "c01",
+      "version": 3,
+      "scenario": "Four friends having fun, laughing on the golf course. It should feel very lifestyle.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Four friends having fun, laughing on the golf course. It should feel very lifestyle.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c01-v4",
+      "concept_id": "c01",
+      "version": 4,
+      "scenario": "Four friends having fun, laughing on the golf course. It should feel very lifestyle.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Four friends having fun, laughing on the golf course. It should feel very lifestyle.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c01-v5",
+      "concept_id": "c01",
+      "version": 5,
+      "scenario": "Four friends having fun, laughing on the golf course. It should feel very lifestyle.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Four friends having fun, laughing on the golf course. It should feel very lifestyle.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c02-v1",
+      "concept_id": "c02",
+      "version": 1,
+      "scenario": "One person swinging their golf club, so it's an action shot.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: One person swinging their golf club, so it's an action shot.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c02-v2",
+      "concept_id": "c02",
+      "version": 2,
+      "scenario": "One person swinging their golf club, so it's an action shot.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: One person swinging their golf club, so it's an action shot.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c02-v3",
+      "concept_id": "c02",
+      "version": 3,
+      "scenario": "One person swinging their golf club, so it's an action shot.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: One person swinging their golf club, so it's an action shot.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c02-v4",
+      "concept_id": "c02",
+      "version": 4,
+      "scenario": "One person swinging their golf club, so it's an action shot.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: One person swinging their golf club, so it's an action shot.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c02-v5",
+      "concept_id": "c02",
+      "version": 5,
+      "scenario": "One person swinging their golf club, so it's an action shot.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: One person swinging their golf club, so it's an action shot.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c03-v1",
+      "concept_id": "c03",
+      "version": 1,
+      "scenario": "Someone on the course holding a phone as if they were talking to it.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Someone on the course holding a phone as if they were talking to it.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c03-v2",
+      "concept_id": "c03",
+      "version": 2,
+      "scenario": "Someone on the course holding a phone as if they were talking to it.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Someone on the course holding a phone as if they were talking to it.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c03-v3",
+      "concept_id": "c03",
+      "version": 3,
+      "scenario": "Someone on the course holding a phone as if they were talking to it.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Someone on the course holding a phone as if they were talking to it.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c03-v4",
+      "concept_id": "c03",
+      "version": 4,
+      "scenario": "Someone on the course holding a phone as if they were talking to it.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Someone on the course holding a phone as if they were talking to it.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c03-v5",
+      "concept_id": "c03",
+      "version": 5,
+      "scenario": "Someone on the course holding a phone as if they were talking to it.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Arrival: anticipation, the round about to start.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: Someone on the course holding a phone as if they were talking to it.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Arrival: anticipation, the round about to start.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c04-v1",
+      "concept_id": "c04",
+      "version": 1,
+      "scenario": "PLACEHOLDER concept 4: scenario to be written by Larry.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 4: scenario to be written by Larry.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c04-v2",
+      "concept_id": "c04",
+      "version": 2,
+      "scenario": "PLACEHOLDER concept 4: scenario to be written by Larry.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 4: scenario to be written by Larry.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c04-v3",
+      "concept_id": "c04",
+      "version": 3,
+      "scenario": "PLACEHOLDER concept 4: scenario to be written by Larry.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 4: scenario to be written by Larry.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c04-v4",
+      "concept_id": "c04",
+      "version": 4,
+      "scenario": "PLACEHOLDER concept 4: scenario to be written by Larry.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 4: scenario to be written by Larry.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c04-v5",
+      "concept_id": "c04",
+      "version": 5,
+      "scenario": "PLACEHOLDER concept 4: scenario to be written by Larry.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 4: scenario to be written by Larry.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c05-v1",
+      "concept_id": "c05",
+      "version": 1,
+      "scenario": "PLACEHOLDER concept 5: scenario to be written by Larry.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 5: scenario to be written by Larry.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c05-v2",
+      "concept_id": "c05",
+      "version": 2,
+      "scenario": "PLACEHOLDER concept 5: scenario to be written by Larry.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 5: scenario to be written by Larry.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c05-v3",
+      "concept_id": "c05",
+      "version": 3,
+      "scenario": "PLACEHOLDER concept 5: scenario to be written by Larry.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 5: scenario to be written by Larry.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c05-v4",
+      "concept_id": "c05",
+      "version": 4,
+      "scenario": "PLACEHOLDER concept 5: scenario to be written by Larry.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 5: scenario to be written by Larry.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c05-v5",
+      "concept_id": "c05",
+      "version": 5,
+      "scenario": "PLACEHOLDER concept 5: scenario to be written by Larry.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Play: energy, friends and the game in motion.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 5: scenario to be written by Larry.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Play: energy, friends and the game in motion.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c06-v1",
+      "concept_id": "c06",
+      "version": 1,
+      "scenario": "PLACEHOLDER concept 6: scenario to be written by Larry.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 6: scenario to be written by Larry.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c06-v2",
+      "concept_id": "c06",
+      "version": 2,
+      "scenario": "PLACEHOLDER concept 6: scenario to be written by Larry.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 6: scenario to be written by Larry.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c06-v3",
+      "concept_id": "c06",
+      "version": 3,
+      "scenario": "PLACEHOLDER concept 6: scenario to be written by Larry.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 6: scenario to be written by Larry.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c06-v4",
+      "concept_id": "c06",
+      "version": 4,
+      "scenario": "PLACEHOLDER concept 6: scenario to be written by Larry.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 6: scenario to be written by Larry.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c06-v5",
+      "concept_id": "c06",
+      "version": 5,
+      "scenario": "PLACEHOLDER concept 6: scenario to be written by Larry.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 6: scenario to be written by Larry.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c07-v1",
+      "concept_id": "c07",
+      "version": 1,
+      "scenario": "PLACEHOLDER concept 7: scenario to be written by Larry.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 7: scenario to be written by Larry.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c07-v2",
+      "concept_id": "c07",
+      "version": 2,
+      "scenario": "PLACEHOLDER concept 7: scenario to be written by Larry.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 7: scenario to be written by Larry.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c07-v3",
+      "concept_id": "c07",
+      "version": 3,
+      "scenario": "PLACEHOLDER concept 7: scenario to be written by Larry.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 7: scenario to be written by Larry.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c07-v4",
+      "concept_id": "c07",
+      "version": 4,
+      "scenario": "PLACEHOLDER concept 7: scenario to be written by Larry.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 7: scenario to be written by Larry.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c07-v5",
+      "concept_id": "c07",
+      "version": 5,
+      "scenario": "PLACEHOLDER concept 7: scenario to be written by Larry.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 7: scenario to be written by Larry.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c08-v1",
+      "concept_id": "c08",
+      "version": 1,
+      "scenario": "PLACEHOLDER concept 8: scenario to be written by Larry.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 8: scenario to be written by Larry.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c08-v2",
+      "concept_id": "c08",
+      "version": 2,
+      "scenario": "PLACEHOLDER concept 8: scenario to be written by Larry.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 8: scenario to be written by Larry.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c08-v3",
+      "concept_id": "c08",
+      "version": 3,
+      "scenario": "PLACEHOLDER concept 8: scenario to be written by Larry.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 8: scenario to be written by Larry.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c08-v4",
+      "concept_id": "c08",
+      "version": 4,
+      "scenario": "PLACEHOLDER concept 8: scenario to be written by Larry.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 8: scenario to be written by Larry.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c08-v5",
+      "concept_id": "c08",
+      "version": 5,
+      "scenario": "PLACEHOLDER concept 8: scenario to be written by Larry.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Peak: the moment of excitement or awe.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 8: scenario to be written by Larry.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Peak: the moment of excitement or awe.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c09-v1",
+      "concept_id": "c09",
+      "version": 1,
+      "scenario": "PLACEHOLDER concept 9: scenario to be written by Larry.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 9: scenario to be written by Larry.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c09-v2",
+      "concept_id": "c09",
+      "version": 2,
+      "scenario": "PLACEHOLDER concept 9: scenario to be written by Larry.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 9: scenario to be written by Larry.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c09-v3",
+      "concept_id": "c09",
+      "version": 3,
+      "scenario": "PLACEHOLDER concept 9: scenario to be written by Larry.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 9: scenario to be written by Larry.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c09-v4",
+      "concept_id": "c09",
+      "version": 4,
+      "scenario": "PLACEHOLDER concept 9: scenario to be written by Larry.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 9: scenario to be written by Larry.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c09-v5",
+      "concept_id": "c09",
+      "version": 5,
+      "scenario": "PLACEHOLDER concept 9: scenario to be written by Larry.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 9: scenario to be written by Larry.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c10-v1",
+      "concept_id": "c10",
+      "version": 1,
+      "scenario": "PLACEHOLDER concept 10: scenario to be written by Larry.",
+      "variation": "An unexpected but natural pose for this scene, the kind you rarely see in an ad.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 10: scenario to be written by Larry.\nVariation: An unexpected but natural pose for this scene, the kind you rarely see in an ad.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c10-v2",
+      "concept_id": "c10",
+      "version": 2,
+      "scenario": "PLACEHOLDER concept 10: scenario to be written by Larry.",
+      "variation": "A candid in-between moment, caught just before or just after the action.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 10: scenario to be written by Larry.\nVariation: A candid in-between moment, caught just before or just after the action.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c10-v3",
+      "concept_id": "c10",
+      "version": 3,
+      "scenario": "PLACEHOLDER concept 10: scenario to be written by Larry.",
+      "variation": "An unusual camera angle or framing that still keeps the product readable.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 10: scenario to be written by Larry.\nVariation: An unusual camera angle or framing that still keeps the product readable.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c10-v4",
+      "concept_id": "c10",
+      "version": 4,
+      "scenario": "PLACEHOLDER concept 10: scenario to be written by Larry.",
+      "variation": "Close on the hands and the product, with the scene soft behind them.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 10: scenario to be written by Larry.\nVariation: Close on the hands and the product, with the scene soft behind them.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    },
+    {
+      "prompt_id": "c10-v5",
+      "concept_id": "c10",
+      "version": 5,
+      "scenario": "PLACEHOLDER concept 10: scenario to be written by Larry.",
+      "variation": "Wide shot with the people small in the scene, the product still clear on the hand.",
+      "arc_position": "Afterglow: the warm, relaxed end of the day.",
+      "voice_notes": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.",
+      "formats": [
+        "4:5",
+        "9:16"
+      ],
+      "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.\nScene: PLACEHOLDER concept 10: scenario to be written by Larry.\nVariation: Wide shot with the people small in the scene, the product still clear on the hand.\nEmotional arc: Afterglow: the warm, relaxed end of the day.\nVoice and tone: Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm. Feels real, like a moment you could have been in. Unique, but not abstract art. Composition first, not the model's looks.\nFormats: 4:5, 9:16"
+    }
+  ]
+}

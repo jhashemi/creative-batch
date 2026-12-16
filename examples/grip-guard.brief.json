@@ -1,0 +1,29 @@
+{
+  "name": "Grip Guard launch set",
+  "product": "Grip Guard",
+  "swipe_dir": "fixtures/swipe",
+  "product_dir": "fixtures/product",
+  "engine": "agent",
+  "versions_per_concept": 5,
+  "formats": ["4:5", "9:16"],
+  "voice": {
+    "tone": "Real and unexpected, with a little personality, never canned. Full Grip Guard brand voice still to confirm.",
+    "notes": [
+      "Feels real, like a moment you could have been in.",
+      "Unique, but not abstract art.",
+      "Composition first, not the model's looks."
+    ]
+  },
+  "concepts": [
+    {"id": "c01", "scenario": "Four friends having fun, laughing on the golf course. It should feel very lifestyle."},
+    {"id": "c02", "scenario": "One person swinging their golf club, so it's an action shot."},
+    {"id": "c03", "scenario": "Someone on the course holding a phone as if they were talking to it."},
+    {"id": "c04", "scenario": "PLACEHOLDER concept 4: scenario to be written by Larry."},
+    {"id": "c05", "scenario": "PLACEHOLDER concept 5: scenario to be written by Larry."},
+    {"id": "c06", "scenario": "PLACEHOLDER concept 6: scenario to be written by Larry."},
+    {"id": "c07", "scenario": "PLACEHOLDER concept 7: scenario to be written by Larry."},
+    {"id": "c08", "scenario": "PLACEHOLDER concept 8: scenario to be written by Larry."},
+    {"id": "c09", "scenario": "PLACEHOLDER concept 9: scenario to be written by Larry."},
+    {"id": "c10", "scenario": "PLACEHOLDER concept 10: scenario to be written by Larry."}
+  ]
+}

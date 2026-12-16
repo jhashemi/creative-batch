@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "best-practices.json",
+  "type": "object",
+  "required": ["kept", "dropped"],
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["category", "value", "reason", "source_ids"],
+      "properties": {
+        "category": {"enum": ["composition", "pose", "lighting", "styling", "setting", "camera"]},
+        "value": {"type": "string", "minLength": 3},
+        "reason": {"type": "string", "minLength": 5},
+        "source_ids": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  },
+  "properties": {
+    "kept": {"type": "array", "items": {"$ref": "#/$defs/entry"}},
+    "dropped": {"type": "array", "items": {"$ref": "#/$defs/entry"}}
+  }
+}

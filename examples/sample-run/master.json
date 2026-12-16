@@ -1,0 +1,42 @@
+{
+  "product": "Grip Guard",
+  "product_refs": [
+    "fixtures/product/grip-guard-01.png",
+    "fixtures/product/grip-guard-02.png",
+    "fixtures/product/grip-guard-03.png"
+  ],
+  "product_rules": [
+    "The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].",
+    "The sleeve's color and material match the product reference images [colorways: TO CONFIRM].",
+    "The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].",
+    "Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.",
+    "The sleeve is shown in use, on a hand holding a club or phone, not floating on its own."
+  ],
+  "components": {
+    "composition": [
+      "Subject off center with open space around them, product in a readable spot."
+    ],
+    "pose": [
+      "Unexpected natural pose: legs crossed with the club resting over the shoulder.",
+      "Hands clasped behind the back holding a phone."
+    ],
+    "lighting": [
+      "Natural daylight on the course, warm late-afternoon sun where it fits."
+    ],
+    "styling": [
+      "Street-style and casual athletic wear in neutral colors."
+    ],
+    "setting": [
+      "Golf course: fairway or putting green, background soft."
+    ],
+    "camera": [
+      "Candid, eye level or slightly low, medium distance."
+    ]
+  },
+  "text": "Product: Grip Guard. Match the product reference images exactly: grip-guard-01.png, grip-guard-02.png, grip-guard-03.png.\nProduct rules, all must hold:\n1. The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].\n2. The sleeve's color and material match the product reference images [colorways: TO CONFIRM].\n3. The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM].\n4. Exactly one sleeve per hand that wears one: not doubled, not missing, not melted into the glove or grip.\n5. The sleeve is shown in use, on a hand holding a club or phone, not floating on its own.\nArt direction:\n- Composition: Subject off center with open space around them, product in a readable spot.\n- Pose ideas, use only where they fit the scene: Unexpected natural pose: legs crossed with the club resting over the shoulder. / Hands clasped behind the back holding a phone.\n- Lighting: Natural daylight on the course, warm late-afternoon sun where it fits.\n- Styling: Street-style and casual athletic wear in neutral colors.\n- Setting: Golf course: fairway or putting green, background soft.\n- Camera: Candid, eye level or slightly low, medium distance.",
+  "warnings": [
+    "unconfirmed product rule: The Grip Guard sleeve is visible in the frame and worn on a finger [which finger: TO CONFIRM].",
+    "unconfirmed product rule: The sleeve's color and material match the product reference images [colorways: TO CONFIRM].",
+    "unconfirmed product rule: The logo or branding on the sleeve appears as it does on the product [placement: TO CONFIRM]."
+  ]
+}

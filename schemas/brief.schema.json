@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "brief.json",
+  "type": "object",
+  "required": ["name", "product", "swipe_dir", "product_dir", "engine", "voice", "formats", "concepts"],
+  "properties": {
+    "name": {"type": "string"},
+    "product": {"type": "string"},
+    "swipe_dir": {"type": "string"},
+    "product_dir": {"type": "string"},
+    "engine": {"enum": ["weavy", "agent"]},
+    "versions_per_concept": {"type": "integer", "minimum": 1, "default": 5},
+    "formats": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "voice": {
+      "type": "object",
+      "required": ["tone"],
+      "properties": {
+        "tone": {"type": "string", "minLength": 3},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "concepts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "scenario"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^c[0-9]{2,}$"},
+          "scenario": {"type": "string", "minLength": 3},
+          "arc": {"type": "string"}
+        }
+      }
+    }
+  }
+}

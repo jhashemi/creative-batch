@@ -1,0 +1,246 @@
+{
+  "swipe_dir": "fixtures/swipe",
+  "references": [
+    {
+      "id": "ref01",
+      "path": "fixtures/swipe/ref01.png",
+      "sha256": "87a242b7a5193380fd76b0d46d194cbbb54f50207c783006e610f3014418bcb6",
+      "width": 240,
+      "height": 300,
+      "tags": [
+        "portrait",
+        "aspect 4:5",
+        "color green"
+      ]
+    },
+    {
+      "id": "ref02",
+      "path": "fixtures/swipe/ref02.png",
+      "sha256": "f1d0e9373b176a206ae790155c119fe2d5d4189abb3cabe39038a15537abccf4",
+      "width": 300,
+      "height": 300,
+      "tags": [
+        "square",
+        "aspect 1:1",
+        "color red"
+      ]
+    },
+    {
+      "id": "ref03",
+      "path": "fixtures/swipe/ref03.png",
+      "sha256": "8f349ce74a9f415861bdb6ebe5321673c7391e06bf1ae3369d41c0aa47cbd35a",
+      "width": 240,
+      "height": 427,
+      "tags": [
+        "portrait",
+        "aspect 9:16",
+        "color blue"
+      ]
+    },
+    {
+      "id": "ref04",
+      "path": "fixtures/swipe/ref04.png",
+      "sha256": "99e9f5709402cef3a86e3e93e0d43e2277a04bd6f85c2e822c849319f1c5f808",
+      "width": 400,
+      "height": 266,
+      "tags": [
+        "landscape",
+        "aspect 3:2",
+        "color yellow"
+      ]
+    },
+    {
+      "id": "ref05",
+      "path": "fixtures/swipe/ref05.png",
+      "sha256": "458e594882b04b4dc82653318d4608ee76163047206e1b0b681fbc8369a447d0",
+      "width": 240,
+      "height": 300,
+      "tags": [
+        "portrait",
+        "aspect 4:5",
+        "color purple"
+      ]
+    },
+    {
+      "id": "ref06",
+      "path": "fixtures/swipe/ref06.png",
+      "sha256": "8c84d109dae1375bad3922092f435da0ff6f99f8b330fd40fc805099135eb001",
+      "width": 300,
+      "height": 300,
+      "tags": [
+        "square",
+        "aspect 1:1",
+        "color yellow"
+      ]
+    },
+    {
+      "id": "ref07",
+      "path": "fixtures/swipe/ref07.png",
+      "sha256": "a4ba231efb49d132ede42014f38208242bcf82f289afe83534f4cf96e9b5e7be",
+      "width": 240,
+      "height": 427,
+      "tags": [
+        "portrait",
+        "aspect 9:16",
+        "color gray"
+      ]
+    },
+    {
+      "id": "ref08",
+      "path": "fixtures/swipe/ref08.png",
+      "sha256": "7c2358381eb4f17689cedbece9d5e2dde41657925c07c51c13a70adfd3a093bd",
+      "width": 400,
+      "height": 266,
+      "tags": [
+        "landscape",
+        "aspect 3:2",
+        "color brown"
+      ]
+    },
+    {
+      "id": "ref09",
+      "path": "fixtures/swipe/ref09.png",
+      "sha256": "b2c32b69bab0f8dc30699656717c20c2c3f3df30aab3cfa4889fcbb7288033db",
+      "width": 240,
+      "height": 300,
+      "tags": [
+        "portrait",
+        "aspect 4:5",
+        "color white"
+      ]
+    },
+    {
+      "id": "ref10",
+      "path": "fixtures/swipe/ref10.png",
+      "sha256": "e8f52c599f4f2d6659330525716f17984ff5ee65a8bb82f907731e970e5fe52b",
+      "width": 300,
+      "height": 300,
+      "tags": [
+        "square",
+        "aspect 1:1",
+        "color pink"
+      ]
+    },
+    {
+      "id": "ref11",
+      "path": "fixtures/swipe/ref11.png",
+      "sha256": "cfa2069fe2780d7876c6be8ef21a91c846255aa84fc24b4303e1586b6d80fde1",
+      "width": 240,
+      "height": 427,
+      "tags": [
+        "portrait",
+        "aspect 9:16",
+        "color gray"
+      ]
+    },
+    {
+      "id": "ref12",
+      "path": "fixtures/swipe/ref12.png",
+      "sha256": "a663b98941e61b821b2e693788960ab3629058b0ffbb0d121b1aa155fa8ea373",
+      "width": 400,
+      "height": 266,
+      "tags": [
+        "landscape",
+        "aspect 3:2",
+        "color pink"
+      ]
+    },
+    {
+      "id": "ref13",
+      "path": "fixtures/swipe/ref13.png",
+      "sha256": "2ac6a49fdae23df2b11c6a242eeed8bfce0a49da92d7bf40f8dc764b433b23e5",
+      "width": 240,
+      "height": 300,
+      "tags": [
+        "portrait",
+        "aspect 4:5",
+        "color white"
+      ]
+    },
+    {
+      "id": "ref14",
+      "path": "fixtures/swipe/ref14.png",
+      "sha256": "fe7257f9c15f68e531bdd1d2ddd2106822e978aae2f454a35990f1e01302e22c",
+      "width": 300,
+      "height": 300,
+      "tags": [
+        "square",
+        "aspect 1:1",
+        "color white"
+      ]
+    },
+    {
+      "id": "ref15",
+      "path": "fixtures/swipe/ref15.png",
+      "sha256": "93b2532f5ed630c85fdc5fc0b696c6060e8aca6b43b0dfa0b894d56673fb4359",
+      "width": 240,
+      "height": 427,
+      "tags": [
+        "portrait",
+        "aspect 9:16",
+        "color white"
+      ]
+    },
+    {
+      "id": "ref16",
+      "path": "fixtures/swipe/ref16.png",
+      "sha256": "6c2050fbb941bb13c863e5b48be4a15c03ed3e95e9f819ca65bd13ed9abc3ef2",
+      "width": 400,
+      "height": 266,
+      "tags": [
+        "landscape",
+        "aspect 3:2",
+        "color white"
+      ]
+    },
+    {
+      "id": "ref17",
+      "path": "fixtures/swipe/ref17.png",
+      "sha256": "1586fe58fb8d0b6217a8a2ab9a1d9174896e68e6db2e540ecea58f1610987c17",
+      "width": 240,
+      "height": 300,
+      "tags": [
+        "portrait",
+        "aspect 4:5",
+        "color white"
+      ]
+    },
+    {
+      "id": "ref18",
+      "path": "fixtures/swipe/ref18.png",
+      "sha256": "f651f41480452cfd7d7b5ac87b19645aa1a4770d05482b2322f3328e2705eb75",
+      "width": 300,
+      "height": 300,
+      "tags": [
+        "square",
+        "aspect 1:1",
+        "color gray"
+      ]
+    },
+    {
+      "id": "ref19",
+      "path": "fixtures/swipe/ref19.png",
+      "sha256": "dcf8a050077856f7d8aac04b2a9bef76effe9480263be9e1ae7b790f9af50159",
+      "width": 240,
+      "height": 427,
+      "tags": [
+        "portrait",
+        "aspect 9:16",
+        "color white"
+      ]
+    },
+    {
+      "id": "ref20",
+      "path": "fixtures/swipe/ref20.png",
+      "sha256": "30c589c59bd28df690271ab0d1536508c48cfd2bf182cf02e609a248b6a965a4",
+      "width": 400,
+      "height": 266,
+      "tags": [
+        "landscape",
+        "aspect 3:2",
+        "color white"
+      ]
+    }
+  ],
+  "duplicates": []
+}

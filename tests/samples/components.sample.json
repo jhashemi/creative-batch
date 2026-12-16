@@ -1,0 +1,26 @@
+[
+  {
+    "reference_id": "ref01",
+    "recreate_prompt": "Candid photo of a golfer on a fairway, standing with legs crossed and the club resting over one shoulder, late afternoon light, street-style clothes, eye-level camera.",
+    "components": {
+      "composition": "Subject off center to the left, open fairway behind, room above the head.",
+      "pose": "Standing with legs crossed at the ankle, club resting over the right shoulder.",
+      "lighting": "Low late-afternoon sun from the side, warm and soft.",
+      "styling": "Street-style layers, neutral colors, cap worn backward.",
+      "setting": "Golf course fairway with trees out of focus.",
+      "camera": "Eye level, medium distance, candid, shallow focus."
+    }
+  },
+  {
+    "reference_id": "ref02",
+    "recreate_prompt": "Photo of a woman on a golf course holding a phone behind her back with both hands, relaxed stance, bright daylight, casual athletic wear.",
+    "components": {
+      "composition": "Subject centered, seen from behind at three quarters, hands and phone in the lower third.",
+      "pose": "Hands clasped behind the back holding a phone, weight on one leg.",
+      "lighting": "Bright midday daylight, crisp shadows.",
+      "styling": "Casual athletic wear, light colors.",
+      "setting": "Putting green with the clubhouse soft in the distance.",
+      "camera": "Slightly low angle, medium shot, candid."
+    }
+  }
+]

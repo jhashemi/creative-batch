@@ -1,0 +1,14 @@
+{
+  "kept": [
+    {"category": "composition", "value": "Subject off center with open space around them, product in a readable spot.", "reason": "Rule 2: one clear subject; rule 1: product reads at a glance.", "source_ids": ["ref01"]},
+    {"category": "pose", "value": "Unexpected natural pose: legs crossed with the club resting over the shoulder.", "reason": "Rule 5: unexpected beats expected while the product still reads.", "source_ids": ["ref01"]},
+    {"category": "pose", "value": "Hands clasped behind the back holding a phone.", "reason": "Rule 5: unusual natural pose; rule 4: caught mid-moment.", "source_ids": ["ref02"]},
+    {"category": "lighting", "value": "Natural daylight on the course, warm late-afternoon sun where it fits.", "reason": "Rule 3: native and real, not studio.", "source_ids": ["ref01", "ref02"]},
+    {"category": "styling", "value": "Street-style and casual athletic wear in neutral colors.", "reason": "Rule 8: neutral wardrobe lets the product stand out.", "source_ids": ["ref01", "ref02"]},
+    {"category": "setting", "value": "Golf course: fairway or putting green, background soft.", "reason": "Rule 8: subject separates from a soft background.", "source_ids": ["ref01", "ref02"]},
+    {"category": "camera", "value": "Candid, eye level or slightly low, medium distance.", "reason": "Rule 3: candid reads as native to the feed.", "source_ids": ["ref01", "ref02"]}
+  ],
+  "dropped": [
+    {"category": "camera", "value": "Shallow focus that blurs the hands.", "reason": "Rule 1: the product sits on the hands and must stay sharp.", "source_ids": ["ref01"]}
+  ]
+}

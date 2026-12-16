@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "references.json",
+  "type": "object",
+  "required": ["swipe_dir", "references", "duplicates"],
+  "properties": {
+    "swipe_dir": {"type": "string"},
+    "duplicates": {"type": "array", "items": {"type": "string"}},
+    "references": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "path", "sha256", "width", "height", "tags"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^ref[0-9]{2,}$"},
+          "path": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "width": {"type": "integer", "minimum": 1},
+          "height": {"type": "integer", "minimum": 1},
+          "tags": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    }
+  }
+}

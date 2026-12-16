@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "picks.json",
+  "type": "object",
+  "required": ["run_id", "keep", "reject"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "keep": {"type": "array", "items": {"type": "string"}},
+    "reject": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["prompt_id"],
+        "properties": {
+          "prompt_id": {"type": "string"},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "video": {"type": "array", "items": {"type": "string"}}
+  }
+}

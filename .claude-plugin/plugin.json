@@ -1,0 +1,9 @@
+{
+  "name": "creative-batch",
+  "version": "0.1.0",
+  "description": "Batch-produces social ad stills and short-form video from a swipe file, product shots and plain-language scenarios. The pipeline handles the volume; a person makes every taste call.",
+  "author": {
+    "name": "Nebula Capital"
+  },
+  "keywords": ["creative", "social ads", "batch", "image generation", "art direction"]
+}

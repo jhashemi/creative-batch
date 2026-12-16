@@ -1,0 +1,16 @@
+{
+  "name": "Reuse check: a second product",
+  "product": "Product B (placeholder)",
+  "swipe_dir": "fixtures/swipe-b",
+  "product_dir": "fixtures/product-b",
+  "engine": "agent",
+  "versions_per_concept": 3,
+  "formats": ["1:1"],
+  "voice": {"tone": "Placeholder voice for the reuse check."},
+  "concepts": [
+    {"id": "c01", "scenario": "PLACEHOLDER product B scenario one."},
+    {"id": "c02", "scenario": "PLACEHOLDER product B scenario two."},
+    {"id": "c03", "scenario": "PLACEHOLDER product B scenario three.", "arc": "Peak: the big moment."},
+    {"id": "c04", "scenario": "PLACEHOLDER product B scenario four."}
+  ]
+}
