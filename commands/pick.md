@@ -5,4 +5,4 @@ argument-hint: <run id>
 
 Run the selection-gate skill for run `$1`.
 
-The person makes every keep and reject call. Report the keep rate for this run and the total keepers so far, then ask whether to rerun with their feedback or move on to `/animate`.
+The person makes every keep and reject call. Report the keep rate for this run and the total keepers so far, then ask whether to rerun with their feedback or move on to `/creative-batch:animate`.

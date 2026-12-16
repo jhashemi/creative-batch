@@ -13,4 +13,4 @@ Run these skills in order, stopping to show the person anything a skill says to 
 4. product-lock (show the master prompt)
 5. scenario-matrix
 
-Finish with a one-line summary: how many references were read, and how many prompts are ready. Then say that `/batch` runs them.
+Finish with a one-line summary: how many references were read, and how many prompts are ready. Then say that `/creative-batch:batch` runs them.

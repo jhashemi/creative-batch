@@ -9,6 +9,7 @@ import datetime
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -19,6 +20,8 @@ IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp"}
 TARGET_KEEPERS = 20
 RUN_CAP = 10
 MAX_CLIPS = 10
+FEEDBACK_MAX = 5
+LIVE_BLOCKERS = ["to confirm", "placeholder"]
 
 COLORS = {
     "black": (20, 20, 20), "white": (240, 240, 240), "gray": (128, 128, 128),
@@ -190,6 +193,33 @@ def _voice(brief):
     return " ".join([v["tone"]] + list(v.get("notes", [])))
 
 
+def _dedupe(items):
+    seen, out = set(), []
+    for item in items:
+        key = item.strip().lower()
+        if key and key not in seen:
+            seen.add(key)
+            out.append(item.strip())
+    return out
+
+
+def feedback_lines(feedback, cap=FEEDBACK_MAX):
+    """Turn a run's picks into a few short prompt lines.
+
+    Kept shots are offered as a feel to match, never as a pose to copy, so they do not
+    fight the prompt's own Variation line. Rejects only become lines when the reviewer
+    gave a reason: a bare reject carries no instruction. Duplicates are merged and each
+    list is capped, so a big review cannot bury the prompt.
+    """
+    kept = _dedupe(f"{k['scenario']} ({k['variation'].rstrip('.')})" for k in feedback["positive"])[:cap]
+    reasons = _dedupe(n.get("reason", "") for n in feedback["negative"])[:cap]
+    lines = []
+    if kept:
+        lines.append("The reviewer kept these last run. Match their feel, not their exact pose: " + "; ".join(kept) + ".")
+    lines += [f"Avoid: {r}" for r in reasons]
+    return lines
+
+
 def matrix(master, brief, feedback=None, variations_path=None, arc_path=None):
     variations = list_section(variations_path or REFERENCES / "variations.md", "Variations")
     arc = list_section(arc_path or REFERENCES / "arc.md", "Default arc")
@@ -198,13 +228,7 @@ def matrix(master, brief, feedback=None, variations_path=None, arc_path=None):
         raise ValueError(f"versions_per_concept is {n} but only {len(variations)} variations are defined")
     concepts = brief["concepts"]
     voice = _voice(brief)
-    fb_lines = []
-    if feedback:
-        for item in feedback["positive"]:
-            fb_lines.append(f"Lean toward: {item['variation']} (kept: {item['scenario']})")
-        for item in feedback["negative"]:
-            why = item.get("reason") or "rejected, no reason given"
-            fb_lines.append(f"Avoid: {why} (rejected: {item['variation']})")
+    fb_lines = feedback_lines(feedback) if feedback else []
     prompts = []
     for i, c in enumerate(concepts):
         arc_pos = c.get("arc") or arc[math.floor(i * len(arc) / len(concepts))]
@@ -227,15 +251,43 @@ def matrix(master, brief, feedback=None, variations_path=None, arc_path=None):
 
 # ---------- runs ----------
 
-def dryrun(prompts_doc, run_dir, run_id):
+def live_blockers(prompts_doc):
+    """Placeholder or unconfirmed text that must not reach an image engine."""
+    found = {}
+    for p in prompts_doc["prompts"]:
+        low = p["text"].lower()
+        for needle in LIVE_BLOCKERS:
+            if needle in low:
+                found.setdefault(needle, []).append(p["prompt_id"])
+    return [f"{len(ids)} prompts still contain '{needle}' text, e.g. {ids[0]}" for needle, ids in found.items()]
+
+
+def run_key(path):
+    """Sort run folders in the order they were made: r2 before r10, dates in date order."""
+    return [int(part) if part.isdigit() else part for part in re.split(r"(\d+)", Path(path).name)]
+
+
+def _run_dirs(runs_dir):
+    return sorted((p for p in Path(runs_dir).iterdir() if (p / "picks.json").exists()), key=run_key)
+
+
+def dryrun(prompts_doc, run_dir, run_id, force=False):
     run_dir = Path(run_dir)
+    old = run_dir / "manifest.json"
+    if old.exists() and not force:
+        done = sum(r["status"] == "generated" for r in load(old)["rows"])
+        if done:
+            raise ValueError(f"{run_dir} already has {done} generated images; re-planning would unlink them. "
+                             "Use a new run id, or force it.")
     save(prompts_doc, run_dir / "prompts.json")
     rows = [{"prompt_id": p["prompt_id"], "concept_id": p["concept_id"], "version": p["version"],
              "prompt_sha": sha_text(p["text"]), "image_path": f"images/{p['prompt_id']}.png",
              "status": "planned", "engine": None, "generated_at": None}
             for p in prompts_doc["prompts"]]
+    blockers = live_blockers(prompts_doc)
     manifest = {"run_id": run_id, "created": _now(), "brief": prompts_doc["brief"],
-                "feedback_from": prompts_doc.get("feedback_from"), "rows": rows}
+                "feedback_from": prompts_doc.get("feedback_from"),
+                "live_ready": not blockers, "live_blockers": blockers, "rows": rows}
     save(manifest, run_dir / "manifest.json")
     return manifest
 
@@ -248,8 +300,11 @@ def register(run_dir, prompt_id, image_path, engine):
         raise ValueError(f"prompt id {prompt_id} is not in this run")
     if not Path(image_path).exists():
         raise ValueError(f"image not found: {image_path}")
+    resolved = Path(image_path).resolve()
+    if run_dir.resolve() not in resolved.parents:
+        raise ValueError(f"save the image inside the run folder first (planned path: {row['image_path']})")
     row.update(status="generated", engine=engine, generated_at=_now(),
-               image_path=str(Path(image_path).resolve().relative_to(run_dir.resolve())))
+               image_path=str(resolved.relative_to(run_dir.resolve())))
     save(manifest, run_dir / "manifest.json")
     return row
 
@@ -320,7 +375,7 @@ def feedback(run_dir):
 
 def stats(runs_dir, target=TARGET_KEEPERS, cap=RUN_CAP):
     runs, total, done, reason, needed = [], 0, False, None, None
-    for rd in sorted(p for p in Path(runs_dir).iterdir() if (p / "picks.json").exists()):
+    for rd in _run_dirs(runs_dir):
         picks = load(rd / "picks.json")
         kept, reviewed = len(picks["keep"]), len(picks["keep"]) + len(picks["reject"])
         total += kept
@@ -335,7 +390,7 @@ def stats(runs_dir, target=TARGET_KEEPERS, cap=RUN_CAP):
 
 def animate_list(runs_dir, max_clips=MAX_CLIPS, fmt="9:16"):
     keepers, marked = [], []
-    for rd in sorted(p for p in Path(runs_dir).iterdir() if (p / "picks.json").exists()):
+    for rd in _run_dirs(runs_dir):
         picks = load(rd / "picks.json")
         keepers += [(rd, pid) for pid in picks["keep"]]
         marked += [(rd, pid) for pid in picks.get("video", []) if pid in picks["keep"]]

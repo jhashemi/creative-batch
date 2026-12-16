@@ -6,20 +6,27 @@ The pipeline does the volume. A person makes every taste call. The only thing it
 
 ## How a run goes
 
-1. **`/brief <brief.json>`** reads the swipe file, breaks each reference into prompt components, keeps the ones that work for social, locks in the product and its rules, and writes one prompt per concept and version. Ten concepts with five versions each gives 50 prompts.
-2. **`/batch <run id>`** generates the images. Add `--dry-run` to plan the run without generating anything.
-3. **`/pick <run id>`** removes images where the product is wrong, shows the rest on a contact sheet, and records which ones you keep. Your picks steer the next run. Rerun until you have about 20 keepers, or stop after 10 runs.
-4. **`/animate`** turns up to 10 of your keepers into vertical short-form clips.
+Plugin commands carry the plugin's name, so `/brief` runs as `/creative-batch:brief`.
+
+1. **`/creative-batch:brief <brief.json>`** reads the swipe file, breaks each reference into prompt components, keeps the ones that work for social, locks in the product and its rules, and writes one prompt per concept and version. Ten concepts with five versions each gives 50 prompts.
+2. **`/creative-batch:batch <run id>`** generates the images. Add `--dry-run` to plan the run without generating anything. A live run is refused while any prompt still holds placeholder or [TO CONFIRM] text.
+3. **`/creative-batch:pick <run id>`** removes images where the product is wrong, shows the rest on a contact sheet, and records which ones you keep. Your picks steer the next run. Rerun until you have about 20 keepers, or stop after 10 runs. Name runs so they sort in order: `r1`, `r2` ... `r10`, or dates.
+4. **`/creative-batch:animate`** turns up to 10 of your keepers into vertical short-form clips.
 
 ## Try it
 
-Start Claude Code with the plugin loaded for one session:
+From inside this folder (the example brief's image paths are relative to it), start Claude Code with the plugin loaded for one session:
 
 ```
-claude --plugin-dir <path to this folder>
+claude --plugin-dir .
 ```
 
-Then run `/brief examples/grip-guard.brief.json`.
+Then run `/creative-batch:brief examples/grip-guard.brief.json`.
+
+## What it relies on
+
+- Python 3 with the packages in `requirements.txt`.
+- For voice checks, the brand-voice plugin. For live images, an image-generation agent or a Weavy connection. Neither ships with this plugin.
 
 ## What is in the folder
 
@@ -53,4 +60,6 @@ Several things need Larry's input. Each is marked [TO CONFIRM] where it lives:
 python3 tests/make_report.py
 ```
 
-This runs every test and rewrites `tests/test-report.md` from the results. It needs Python 3 with Pillow, jsonschema and pytest. Tests that need something not yet available are reported as BLOCKED, never as passed.
+This runs every test and rewrites `tests/test-report.md` from the results. Tests that need something not yet available are reported as BLOCKED, never as passed.
+
+To check that the tests themselves catch bugs, run `python3 tests/mutation_check.py`. It plants 27 known bugs, one at a time, in a scratch copy and reports any the tests miss.

@@ -1,8 +1,13 @@
 {
   "run_id": "r1",
-  "created": "2026-12-16T03:42:50+00:00",
+  "created": "2026-12-16T17:23:03+00:00",
   "brief": "Grip Guard launch set",
   "feedback_from": null,
+  "live_ready": false,
+  "live_blockers": [
+    "50 prompts still contain 'to confirm' text, e.g. c01-v1",
+    "35 prompts still contain 'placeholder' text, e.g. c04-v1"
+  ],
   "rows": [
     {
       "prompt_id": "c01-v1",

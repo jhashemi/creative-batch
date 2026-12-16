@@ -281,10 +281,11 @@ def test_t09_feedback_reaches_next_run(label, evidence, tmp_path):
     assert len(fb["positive"]) == 2 and len(fb["negative"]) == 1
     doc2 = matrix(master, BRIEF, feedback=fb)
     assert doc2["feedback_from"] == "r1"
-    kept_variation = next(p["variation"] for p in load(run1 / "prompts.json")["prompts"] if p["prompt_id"] == "c01-v1")
+    kept_scenario = next(c["scenario"] for c in BRIEF["concepts"] if c["id"] == "c03")
     for p in doc2["prompts"]:
-        assert "Lean toward" in p["text"] and kept_variation in p["text"]
-        assert "Avoid" in p["text"] and "feels staged" in p["text"]
+        kept_line = next(l for l in p["text"].splitlines() if l.startswith("The reviewer kept these"))
+        assert kept_scenario in kept_line
+        assert "Avoid: feels staged" in p["text"]
     _picks(run1, "r1", keep=["nope-v1"], reject=[])
     with pytest.raises(ValueError):
         feedback(run1)
@@ -362,7 +363,8 @@ def test_t12_render_video(label):
 # ---------- T13 reuse ----------
 
 def test_t13_second_product_no_code_change(label, evidence, tmp_path):
-    label("T13", "A second product brief runs end to end with no code changes", "dry run with placeholder product")
+    label("T13", "A second product brief runs from intake to a planned run with no code changes",
+          "dry run; reuses the sample art direction because deconstruction needs real images")
     brief_b = load(SAMPLES / "product-b.brief.json")
     refs = intake(FIX / "swipe-b")
     assert validate("references", refs) == []

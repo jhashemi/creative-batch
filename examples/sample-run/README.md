@@ -8,7 +8,7 @@ This is a dry run of the Grip Guard brief, made with the command line on placeho
 | `best-practices.json` | hand-written sample | In a real run Claude writes this from the swipe file. This one is drawn from the poses and look Larry described. |
 | `master.json` | `cb.py lock` | Prints 3 warnings: the product rules still marked [TO CONFIRM] |
 | `prompts.json` | `cb.py matrix` | 50 prompts: 10 concepts x 5 versions |
-| `runs/r1/manifest.json` | `cb.py dryrun` | 50 planned images, none generated |
+| `runs/r1/manifest.json` | `cb.py dryrun` | 50 planned images, none generated. Marked `live_ready: false`: every prompt still carries unconfirmed product rules, and 35 carry placeholder scenarios. `cb.py preflight` refuses a live run until those are filled in. |
 
 Not in this sample, and why:
 

@@ -42,6 +42,7 @@ def main(argv=None):
     s = sub.add_parser("dryrun", help="plan a run: write its manifest without generating")
     s.add_argument("--prompts", required=True)
     s.add_argument("--run-dir", required=True)
+    s.add_argument("--force", action="store_true", help="re-plan even if images are already registered")
 
     s = sub.add_parser("register", help="link a generated image to its prompt")
     s.add_argument("--run-dir", required=True)
@@ -62,9 +63,25 @@ def main(argv=None):
     s.add_argument("--runs", required=True)
     s.add_argument("--out", required=True)
 
-    a = ap.parse_args(argv)
+    s = sub.add_parser("preflight", help="refuse a live run while prompts hold placeholder or unconfirmed text")
+    s.add_argument("--run-dir", required=True)
 
-    if a.cmd == "intake":
+    a = ap.parse_args(argv)
+    try:
+        return _run(a)
+    except (ValueError, FileNotFoundError, KeyError, json.JSONDecodeError) as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 2
+
+
+def _run(a):
+    if a.cmd == "preflight":
+        blockers = cblib.live_blockers(cblib.load(Path(a.run_dir) / "prompts.json"))
+        if blockers:
+            print("NOT READY for a live run:\n" + "\n".join(blockers))
+            return 1
+        print(f"{a.run_dir}: ready for a live run")
+    elif a.cmd == "intake":
         out = cblib.intake(a.swipe)
         cblib.save(out, a.out)
         print(f"{len(out['references'])} references, {len(out['duplicates'])} duplicates dropped -> {a.out}")
@@ -88,8 +105,10 @@ def main(argv=None):
         print(f"{len(doc['prompts'])} prompts -> {a.out}")
     elif a.cmd == "dryrun":
         run_dir = Path(a.run_dir)
-        m = cblib.dryrun(cblib.load(a.prompts), run_dir, run_dir.name)
+        m = cblib.dryrun(cblib.load(a.prompts), run_dir, run_dir.name, force=a.force)
         print(f"{len(m['rows'])} planned images -> {run_dir / 'manifest.json'}")
+        for b in m["live_blockers"]:
+            print("NOT READY for a live run:", b)
     elif a.cmd == "register":
         row = cblib.register(a.run_dir, a.prompt_id, a.image, a.engine)
         print(f"{row['prompt_id']} -> {row['image_path']}")

@@ -1,6 +1,6 @@
 # Build log
 
-Written in past tense, as the build prompt asked. Everything here happened in this build on 2026-12-15. Nothing in it is projected or assumed.
+Written in past tense, as the build prompt asked. Everything here happened in this build on 2026-12-15, or in the self-review on 2026-12-16. Nothing in it is projected or assumed.
 
 ## What was built, in order
 
@@ -13,6 +13,24 @@ Written in past tense, as the build prompt asked. Everything here happened in th
 7. **Official validator.** `claude plugin validate` passed. Its directory checks flagged a missing README (written), a missing LICENSE (left for the owner to choose) and no icon (not needed for private use).
 8. **Sample dry run, and a design flaw it exposed.** Running the Grip Guard brief through the command line showed a real problem in the prompts. Both swipe-file poses went into every prompt as art direction, and version 1's variation named a specific pose. So the action scene, "one person swinging their golf club", was told to stand with legs crossed and the club over the shoulder. Fixed in two places: swipe-file poses became "pose ideas, use only where they fit the scene", and version 1 now asks for "an unexpected but natural pose for this scene". All tests still passed after the fix.
 9. **Report.** `tests/make_report.py` runs the suite and writes `tests/test-report.md` from the results, so the report cannot drift from what actually ran.
+
+## Self-review, 2026-12-16
+
+The build was audited the next day. Four checks, and what each found:
+
+1. **Clean rebuild.** A fresh copy with the placeholder images deleted and rebuilt gave the same results: 17 passed, 8 blocked, validator passed. The placeholder images came back byte for byte identical.
+2. **Planted bugs.** 21 known bugs were planted in the code one at a time. The tests caught 15 and missed 6: stopping at exactly 20 keepers, a prompt count that doesn't match the brief, the default arc collapsing to one stage, duplicate prompt ids, a pick that is both kept and rejected, and two records for one reference.
+3. **Edge cases and the command line.** The tests had only called the library, never the command line the skills actually use. Probing both found four real bugs:
+   - **Run order.** Runs named `r1` to `r10` were read as r1, r10, r2 ... so the stop rule could fire at the wrong run. In the probe it said 8 runs were needed when the answer was 7.
+   - **Feedback at real scale.** With 7 keepers and 43 rejects, every prompt grew by 50 lines. 40 of them said "Avoid: rejected, no reason given", and prompts were told to lean toward and avoid the same direction at once. The T9 test had only used 2 keepers and 1 reject, so it never saw this.
+   - **Placeholder text reaching live prompts.** All 50 prompts carried "[TO CONFIRM]" product rules, and 35 carried "PLACEHOLDER" scenarios. Nothing stopped them from going to an image engine.
+   - **Re-planning wiped a run.** Running the dry run again on a run that already had images silently unlinked every image from its prompt.
+   - Also: command-line errors printed Python tracebacks, and an image saved outside the run folder gave a confusing message.
+4. **Claims against evidence.** The README called the commands `/brief` and so on; plugin commands are actually prefixed with the plugin's name (`/creative-batch:brief`). The README also didn't say the example brief must be run from inside the plugin folder, or that the brand-voice plugin and an image engine are outside dependencies. The `${CLAUDE_PLUGIN_ROOT}` path variable the skills rely on was checked against the official plugin docs and is correct. The T13 reuse test was worded "end to end" but skips the two steps that need real images; the wording now says so.
+
+**Fixes.** Run folders now sort in natural order. Feedback now merges duplicates, drops rejects that carry no reason, caps kept examples and avoid lines at five each, and offers kept shots as a feel to match rather than a pose to copy. A new `preflight` command, and a `live_ready` flag in every manifest, refuse a live run while placeholder or unconfirmed text remains; the batch-generate skill now runs it first. Re-planning a run with images is refused unless forced. Command-line errors print one plain line. README, commands and requirements were corrected.
+
+**After the fixes.** 26 passed, 0 failed, 8 still blocked (unchanged, same reasons). The planted-bug check was widened to 27 bugs, including one for each fix, and catches all 27. It now ships as `tests/mutation_check.py`.
 
 ## Choices made without Larry's input
 
@@ -40,4 +58,4 @@ Where the brief did not say how something worked, the simplest option that passe
 
 ## Not yet validated
 
-17 tests pass, but most of them prove the plumbing on placeholders, not the creative on real material. The report marks the scope of every pass. Live generation, the accuracy checker on real renders, the brand voice judgment, video and Larry's sign-off are all still ahead.
+26 tests pass, but most of them prove the plumbing on placeholders, not the creative on real material. The report marks the scope of every pass. Live generation, the accuracy checker on real renders, the brand voice judgment, video and Larry's sign-off are all still ahead.
